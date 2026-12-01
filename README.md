@@ -1,6 +1,6 @@
-# Gabriella Silva | Portfólio
+Landing Page | Projeto de estudo
 
-Landing page de portfólio para apresentar quem eu sou e os meus projetos, feita com HTML e CSS e com layout responsivo para computador, tablet e celular.
+Landing page de portfólio criada para praticar HTML e CSS. Todo o conteúdo é fictício: os textos, a foto e os projetos exibidos são apenas de exemplo, usados para treinar a construção de uma página completa.
 
 **Veja online:** [gabriellasilvar.github.io/landing-page-projetos](https://gabriellasilvar.github.io/landing-page-projetos/)
 
